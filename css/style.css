@@ -1,0 +1,398 @@
+/* Estils generals */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Capçalera i navegació */
+.capcalera-superior {
+    background-color: #0f172a;
+    padding: 18px 20px;
+}
+
+.capcalera-menu {
+    background-color: #1e293b;
+    padding: 12px 20px;
+}
+
+.contenidor {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: #ffffff;
+}
+
+.menu a.actiu {
+    color: #ffffff;
+    font-weight: bold;
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 3px;
+}
+
+/* Secció principal */
+.seccio {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.titol-pagina {
+    margin-bottom: 25px;
+}
+
+.titol-pagina h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.titol-pagina h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.subtitol {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Portada (index.html) */
+.portada {
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+    padding: 55px 20px;
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: 30px auto 0;
+}
+
+.etiqueta-setmana {
+    display: inline-block;
+    background-color: #0284c7;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+}
+
+.portada h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.portada p {
+    color: #cbd5e1;
+    max-width: 600px;
+    margin: 0 auto 22px;
+    line-height: 1.5;
+}
+
+/* Graella de targetes (index.html i processadors.html) */
+.graella {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.targeta {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.imatge-caixa {
+    background-color: #e2e8f0;
+    color: #475569;
+    height: 150px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.marca {
+    display: block;
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.targeta h2,
+.targeta h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.descripcio {
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    flex: 1;
+}
+
+.preu {
+    color: #0284c7;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+/* Botons */
+.boto {
+    display: inline-block;
+    background-color: #0284c7;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.boto:hover {
+    background-color: #0369a1;
+}
+
+.boto:active {
+    transform: scale(0.98);
+}
+
+.boto-ample {
+    width: 100%;
+}
+
+.boto-clar {
+    background-color: #ffffff;
+    color: #0284c7;
+    border: 1px solid #0284c7;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boto-clar:hover {
+    background-color: #f0f9ff;
+}
+
+.boto-clar:active {
+    transform: scale(0.98);
+}
+
+.boto-taronja {
+    background-color: #ea580c;
+}
+
+.boto-taronja:hover {
+    background-color: #c2410c;
+}
+
+.boto-taronja-clar {
+    color: #ea580c;
+    border-color: #ea580c;
+}
+
+.boto-taronja-clar:hover {
+    background-color: #fff7ed;
+}
+
+/* Formulari de contacte (contacte.html) */
+.formulari {
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.bloc-formulari {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.bloc-formulari legend {
+    color: #ea580c;
+    font-weight: bold;
+    padding: 0 6px;
+}
+
+.subbloc-opcions {
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 10px 12px;
+}
+
+.subbloc-opcions legend {
+    color: #1e293b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 0 6px;
+}
+
+.camp {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.camp label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.camp input,
+.camp select,
+.camp textarea {
+    padding: 9px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.opcions-linia {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.opcions-linia label {
+    font-weight: normal;
+}
+
+.casella-privacitat {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.casella-privacitat input {
+    margin-right: 6px;
+}
+
+.accions-formulari {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+/* Cistell (cistell.html) */
+.llista-cistell {
+    max-width: 720px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.fila-cistell {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.fila-cistell .preu {
+    margin-bottom: 0;
+}
+
+.miniatura {
+    width: 70px;
+    height: 70px;
+    background-color: #e2e8f0;
+    color: #475569;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.info-cistell {
+    flex: 1;
+}
+
+.resum-total {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 18px;
+    margin-top: 10px;
+}
+
+.linia-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.linia-total .preu {
+    margin-bottom: 0;
+}
+
+/* Peu de pàgina */
+.peu-pagina {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    padding: 22px 20px;
+    margin-top: 50px;
+    font-size: 13px;
+}

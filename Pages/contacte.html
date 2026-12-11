@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BitForge - Contacta'ns</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="capcalera-superior">
+            <div class="contenidor">
+                <a href="../index.html" class="logo">Bit<span>Forge</span></a>
+            </div>
+        </div>
+        <nav class="capcalera-menu">
+            <div class="contenidor">
+                <ul class="menu">
+                    <li><a href="../index.html">Inici</a></li>
+                    <li><a href="processadors.html">Processadors</a></li>
+                    <li><a href="contacte.html" class="actiu">Contacta'ns</a></li>
+                    <li><a href="cistell.html">Cistell (3)</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="seccio">
+            <div class="titol-pagina">
+                <h1>Contacta'ns</h1>
+                <p class="subtitol">Tens algun dubte sobre un producte o una comanda? Escriu-nos i et respondrem el més aviat possible.</p>
+            </div>
+
+            <form class="formulari">
+                <fieldset class="bloc-formulari">
+                    <legend>Les teves dades</legend>
+
+                    <div class="camp">
+                        <label for="nom">Nom i cognoms</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+
+                    <div class="camp">
+                        <label for="correu">Correu electrònic</label>
+                        <input type="email" id="correu" name="correu" required>
+                    </div>
+
+                    <div class="camp">
+                        <label for="telefon">Telèfon (opcional)</label>
+                        <input type="tel" id="telefon" name="telefon" placeholder="9 xifres">
+                    </div>
+                </fieldset>
+
+                <fieldset class="bloc-formulari">
+                    <legend>La teva consulta</legend>
+
+                    <div class="camp">
+                        <label for="motiu">Motiu del contacte</label>
+                        <select id="motiu" name="motiu">
+                            <option value="" selected disabled>Tria un motiu</option>
+                            <option value="compatibilitat">Compatibilitat de peces</option>
+                            <option value="comanda">Estat d'una comanda</option>
+                            <option value="garantia">Garantia i devolucions</option>
+                            <option value="altres">Altres consultes</option>
+                        </select>
+                    </div>
+
+                    <div class="camp">
+                        <label for="num-comanda">Número de comanda (opcional)</label>
+                        <input type="text" id="num-comanda" name="num-comanda" placeholder="Per exemple: BF-12345">
+                    </div>
+
+                    <fieldset class="subbloc-opcions">
+                        <legend>Com prefereixes que et contestem?</legend>
+                        <div class="opcions-linia">
+                            <label><input type="radio" name="resposta" value="correu" checked> Per correu</label>
+                            <label><input type="radio" name="resposta" value="telefon"> Per telèfon</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="camp">
+                        <label for="missatge">Missatge</label>
+                        <textarea id="missatge" name="missatge" rows="5" placeholder="Explica'ns en què et podem ajudar..." required></textarea>
+                    </div>
+                </fieldset>
+
+                <div class="casella-privacitat">
+                    <label>
+                        <input type="checkbox" name="privacitat" required>
+                        He llegit i acepto la política de privacitat.
+                    </label>
+                </div>
+
+                <div class="accions-formulari">
+                    <button type="reset" class="boto-clar boto-taronja-clar">Esborra-ho tot</button>
+                    <button type="submit" class="boto boto-taronja">Enviar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="peu-pagina">
+        <div class="contenidor">
+            <p>&copy; 2026 BitForge &middot; Pàgina de pràctiques</p>
+        </div>
+    </footer>
+
+</body>
+</html>
